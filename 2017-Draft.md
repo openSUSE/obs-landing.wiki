@@ -65,5 +65,5 @@ As we spend 30% of our time in the SCRUM sprint on development tasks (refactorin
 
 We also start to implement the feature of uploading appliance images directly to Amazon EC2/Azure from the OBS and by today have a first prototype ready.
 
-## A. **Lot**. Of. Stuff.
-These are the highlights of our year, we sure have been busy 🐝s. It has been a lot of fun and we are very much looking forward to 2018.
+## 2017. A. **Lot**. Of. Stuff.
+These are the highlights of our year, we for sure have been busy 🐝s. But it has been a lot of fun, we learned so much from you and from each other and we are still full of new ideas. Hence, we are very much looking forward to hack the Open Build Service in 2018!
