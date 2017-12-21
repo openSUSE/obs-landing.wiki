@@ -1,0 +1,138 @@
+# Open Build Service Frontend Team Highlights 2017
+
+The year is coming to an end, all the presents lie under the tree and the
+champaign is already cold for new years. Being the good agile folks that we are,
+we think this is the perfect time to reflect on how 2017 went, on the tunes and
+adjustments we introduced. And to trace the steps of our journey but also to get
+ideas how to become more effective in 2018.
+
+So let's look at some of the highlights that have happened this year. Bare with
+us, this is a very long post, but worth it, promised!
+
+## January
+In January the year started off with some changes to the team, SUSE hired Evan
+mid-December, so he was still shiny and had this new developer smell we all
+like so much. But around the same time there was also the departure of Shyukri
+to another team inside SUSE where he could utilize his QA skills better.
+
+Code wise the year kicked off with a Ruby 2.4 port, the introduction of
+property tests into our test suite and a new API route to get the GPG key and
+SSL certificate for a project.
+
+It's also around the time we start to invite guests to our review meeting to expose
+more people to what we achieve and we start to think about how we can address the
+rising need to get numbers out of the OBS for business intelligence reasons.
+
+## February
+February is traditionally FOSDEM time so a couple of us went there and Christian
+held a talk about [Continuous Integration with the Open Build Service](https://archive.fosdem.org/2017/schedule/event/continuous_integration_with_obs/).
+After FOSDEM we used the opportunity that people already where on the move to hold our
+first 'official' get together as a team in the SUSE headquarters in Nürnberg and
+kicked off the **Grand OBS Development Boot-camp** where we met a lot of our stakeholders
+(distribution packagers & maintainers, OBS admins, OBS customers etc.) to understand how they
+utilize the OBS, talked about our mid/long plans and explored new technologies.
+
+We also integrated the backend tests into our CI cycle on Travis, refactored the
+build results and participated in SUSEs Hack Week 15 where everyone was busy exploring,
+learning new things.
+
+## March
+In March we introduced pundit for authorization into the OBS attribute system, some new
+[service classes](https://blog.engineyard.com/2014/keeping-your-rails-controllers-dry-with-services) for the
+`Project` model and [foreman](https://rubygems.org/gems/foreman) to manage all
+processes you need for running our application.
+
+Henne also had his 17(!) year aniversary with SUSE, we helped run the [SUSE Students Day](https://github.com/ChrisBr/mentoring/wiki/SUSE-Students-Day)
+and making room for new server racks in the one of the data centers by moving
+the complete SUSE Studio rack to another floor in under 6 hours.
+
+## April
+This month started off with a bang when it was announced on the 1st of April
+that Microsoft acquired OBS to integrate it into Visual Studio ;-) On the more
+serious front it was release time for [2.8](http://openbuildservice.org/2017/04/07/version-2.8/)
+with loads of new features and fixes. We also celebrated the 3000th pull request to
+our repository and the 10000th CI build in Travis!
+
+After releasing 2.8 we started adding more features to the code base. Christian enabled
+[peek](https://github.com/peek/peek) to profile SQL and memcache queries, Evan
+encapsulated all our authentication code into the `Authenticator` class and
+Björn added kerberos support to it.
+
+Some of us also participated in a hands-on workshop that the openQA team held.
+Not long after our own [openQA test suite](https://github.com/os-autoinst/os-autoinst-distri-obs)
+for the appliances we ship came out of this. Learn->Implement->Repeat!
+
+## May
+In May we started to take over deployment of the [openSUSE instance](https://build.opensuse.org),
+shipped the the OBS 2.8.1 bugfix release, started to track flickering tests in our CI suite and
+introduced the job history page in the UI. We also came out with the KIWI
+import service in combination with the image template page as first shot at the Studio Express
+workflow. And additionally to all of that we started to research message queues.
+Phew....
+
+It is also the month where we first started to publish [sprint reports](http://openbuildservice.org/2017/05/05/frontend-sprint-report-1/)
+to make it even easier to follow the OBS frontend development. At the end of the month most of us
+gather in Nürnberg once again to organize, attend and speak at the openSUSE Conference. We contributed
+eight(!) talks & workshops to the oSC17 schedule.
+
+## June
+Because someone invented the Beergarden and other summer goodies like vacation, June was a bit more quiet.
+https://github.com/peek/peekNevertheless we introduced a page to the UI where you can look up the reason why your package has been built
+and some of us started to hack away at a big refactoring of `BsRequest.collection` and a first stab at
+our `Event` subsystem.
+
+## July
+The next month we where picking up pace again. An unexpected downtime of the
+backend left us with 2+ million events in our queues for delayed jobs. This
+exposed many issues with this sub-system so a bunch of us really dived into
+this. We also shipped another bugfix release (2.8.2), introduced the Studio
+Express repository/package list editor and made it possible to subscribe to an
+RSS feed for your personal notifications. To address the rising demand for LDAP
+support we also started to look deeper into this code and respective tests.
+
+It was also the month where we started to make use of the brilliant depfu service (Hey Florian: 💚),
+and the month we wrote our first post-mortem report for failed deployments.
+
+August
+------
+In August
+We start to use codeclimate in pull-requests
+By August we deployed 4 out of 5 week days, nearly continous ;-)
+OBS 2.8.3 Release
+Started introducing our backend api abstraction layer Backend::Api
+
+September
+---------
+We introduce the demolition squad
+Christian is 3, Manuel 4 and Eduardo & Ana 1 year at SUSE
+Björn easily tops this with 10!
+Alex starts his apprenticeship in our team
+Studio Onsite 1.3.16
+Ana, David and Eduardo go to Euruko (pictures!)
+HPE Software and Micro Focus Merger Completes
+SUSE Studio Express launches
+We collaborated with the SUSE Docu team and refreshed all our OBS books/guides
+
+Oct
+---
+Source to Image Workshop at SUSECon + Open Source Summit Europe (?)
+Ana visits openSUSE.asia
+Christian coach beim Rails Girls Workshop in München.
+The biggest error in mankinds history is made: Ana isn't elected as SUSE 25 year bake off winner!
+Another 2 day outtake of our service because the whole NBG building goes down
+Implemented a RabbitMQ message bus
+Changed the hashing of the passwords in our database
+Notifications for projects in your watchlist
+
+
+November
+--------
+http://blog.susestudio.com/2017/11/shut-down-of-suse-studio-at.html
+Hackweek 16 (projects?)
+Second Onsite/Offsite -> https://etherpad.nue.suse.com/p/bs-onsite-meeting-nov-2017
+
+Dec
+---
+We introduce a Development PO that is reposinsible for developer cards
+Cloud Upload
+- First time we do a feature together with the backend team
