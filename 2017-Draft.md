@@ -57,14 +57,12 @@ In October we finish off the implementation of a RabbitMQ based message bus for 
 
 Eduardo and Bjrön hold a [workshop at the Open Source Summit Europe](https://osseu17.sched.com/event/ByRq/workshop-continuous-integration-with-the-open-build-service-eduardo-navarro-bjorn-geuken-suse-linux-gmbh), Ana visits openSUSE.asia and Christian is coaching at the Rails Girls Workshop in Munich. 
 
-November
---------
-http://blog.susestudio.com/2017/11/shut-down-of-suse-studio-at.html
-Hackweek 16 (projects?)
-Second Onsite/Offsite -> https://etherpad.nue.suse.com/p/bs-onsite-meeting-nov-2017
+## November
+Last month the [shutdown of SUSE Studio](http://blog.susestudio.com/2017/11/shut-down-of-suse-studio-at.html) is announced, another round of innovative coding happens at SUSEs Hackweek 16 and we gather for our second workshop at the SUSE headquarter in Nürnberg. There we mostly talk about how we can replace the OBS frontend technology which is a bit dated and how to extend the Studio Express workflow. 
 
-Dec
----
-We introduce a Development PO that is reposinsible for developer cards
-Cloud Upload
-- First time we do a feature together with the backend team
+## December
+As we spend 30% of our time in the SCRUM sprint on development tasks (refactoring, extending the test suite, write architectural documentation etc.) we introduce the concept of a *Development Owner* (additionally to the *Product Owner*) into our SCRUM. The **DO** is responsible to groom our development backlog and plan for development tasks in the next sprint.
+
+We also start to research uploading appliance images directly to Amazon EC2 and Azure and by today have a first prototype ready.
+
+
