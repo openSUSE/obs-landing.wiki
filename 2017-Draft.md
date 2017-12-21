@@ -72,4 +72,4 @@ This month we continued with improvements to our SCRUM process. As we spend 30% 
 We also started to implement the feature of uploading appliance images directly to Amazon EC2/Azure from the OBS and by today have a first prototype ready.
 
 ## 2017. A. **Lot**. Of. Stuff.
-These are the highlights of our year, we for sure have been busy 🐝s. But it has been a lot of fun, we learned so much from you and from each other and we are still full of new ideas. Hence, we are very much looking forward to hack the Open Build Service in 2018!
+These are the highlights of our year, we for sure have been busy 🐝s. But it has been a lot of fun, we learned so much from you and from each other and we are still full of new ideas. Hence, we are very much looking forward to keep on hacking the Open Build Service! Merry Christmas and a Happy New Year (if your into that kind of thing), we see your around in 2018!
