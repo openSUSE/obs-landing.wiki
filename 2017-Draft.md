@@ -63,6 +63,7 @@ Last month the [shutdown of SUSE Studio](http://blog.susestudio.com/2017/11/shut
 ## December
 As we spend 30% of our time in the SCRUM sprint on development tasks (refactoring, extending the test suite, write architectural documentation etc.) we introduce the concept of a *Development Owner* (additionally to the *Product Owner*) into our SCRUM. The **DO** is responsible to groom our development backlog and plan for development tasks in the next sprint.
 
-We also start to research uploading appliance images directly to Amazon EC2 and Azure and by today have a first prototype ready.
+We also start to implement the feature of uploading appliance images directly to Amazon EC2/Azure from the OBS and by today have a first prototype ready.
 
-
+## A. **Lot**. Of. Stuff.
+These are the highlights of our year, we sure have been busy 🐝s. It has been a lot of fun and we are very much looking forward to 2018.
