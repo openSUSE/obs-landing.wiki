@@ -1,8 +1,10 @@
 # Open Build Service Frontend Team Highlights 2017
 
-The year is coming to an end, all the presents lie under the tree and the champaign is already cold for new years. Being the good agile folks that we are, we think this is the perfect time to reflect on how 2017 went, on the tunes and adjustments we introduced. And to trace the steps of our journey but also to get ideas how to become more effective in 2018.
+The year is coming to an end, all the presents lie under the tree and the champaign is already cold for new years. Being the good agile folks that we are, we think this is the perfect time to reflect on how 2017 went, on the tunes and adjustments we introduced. Not only to trace the steps of our journey but also to get ideas how to become more effective in 2018.
 
-So let's look at some of the highlights that have happened this year. Bare with us, this is a very long post, but worth it, promised!
+So let's look at some of the highlights that have happened this year. Bare with us, this is a very long post, but one worth reading, promised!
+
+<img src="https://media.giphy.com/media/j1bTUuCmIlZ4Y/giphy.gif">
 
 ## January
 In January the year started off with some changes to the team, SUSE hired Evan mid-December, so he was still shiny and had this new developer smell we all like so much. But around the same time there was also the departure of Shyukri to another team inside SUSE where he could utilize his QA skills better.
@@ -48,9 +50,9 @@ It was also the month where we started to make use of the brilliant [depfu](http
 In August we start to use [codeclimate in pull-requests](https://codeclimate.com/github/openSUSE/open-build-service), shipped another bugfix release (2.8.3) and introduced a brand new backend abstraction layer `Backend::Api`. By end of August we usually deploy 4 out of 5 week days, so we almost switched to continuous deployment ;-)
 
 ## September
-The next month we introduce the concept of a **demolition squad**, 2 people who are responsible for all the repetitive tasks like issue/exception triage, package/gem updates, deployments and so on. We also collaborate with the SUSE documentation team to [refresh all our OBS books/guides](http://openbuildservice.org/2017/09/22/two-new-guides-for-builders/). Björn celebrates a full decade at SUSE and Alex starts his apprenticeship in our team.
+The next month we introduce the concept of a **demolition squad**, 2 people who are responsible for all the repetitive tasks like issue/exception triage, package/gem updates, deployments and so on. We also collaborate with the SUSE documentation team to [refresh all our OBS books/guides](http://openbuildservice.org/2017/09/22/two-new-guides-for-builders/). Björn celebrates a full decade at SUSE and Alex starts his apprenticeship in our team and sadly it's also the month we see another departure from the team, as we all have to wish Jan farewell because he leaves SUSE. 
 
-It's also the month we launch SUSE Studio Express workflow to the public that we have worked on so long.
+But it's also the month we launch SUSE Studio Express workflow to the public that we have worked on for so long! 
 
 ## October
 In October we finish off the implementation of a RabbitMQ based message bus for the OBS, update the hashing algorithm of the passwords in our database and enable notifications for projects in your watchlist. 
