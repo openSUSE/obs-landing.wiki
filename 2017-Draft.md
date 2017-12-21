@@ -42,33 +42,20 @@ Because someone invented the Beergarden and other summer goodies like vacation, 
 The next month we where picking up pace again. An unexpected downtime of the backend left us with 2+ million events in our queues for delayed jobs. This exposed many issues with this sub-system so a bunch of us really dived into
 this. We also shipped another bugfix release (2.8.2), introduced the Studio Express repository/package list editor and made it possible to subscribe to an RSS feed for your personal notifications. To address the rising demand for LDAP support we also started to look deeper into this code and respective tests.
 
-It was also the month where we started to make use of the brilliant depfu service (Hey Florian: 💚), and the month we wrote our [first post-mortem report](http://openbuildservice.org/2017/07/04/post-mortem-1/) for failed deployments.
+It was also the month where we started to make use of the brilliant [depfu](https://depfu.com/) service (Hey Florian: 💚), and the month we wrote our [first post-mortem report](http://openbuildservice.org/2017/07/04/post-mortem-1/) for failed deployments.
 
-August
-------
-In August
-We start to use codeclimate in pull-requests
-By August we deployed 4 out of 5 week days, nearly continous ;-)
-OBS 2.8.3 Release
-Started introducing our backend api abstraction layer Backend::Api
+## August
+In August we start to use [codeclimate in pull-requests](https://codeclimate.com/github/openSUSE/open-build-service), shipped another bugfix release (2.8.3) and introduced a brand new backend abstraction layer `Backend::Api`. By end of August we usually deploy 4 out of 5 week days, so we almost switched to continuous deployment ;-)
 
-September
----------
-We introduce the demolition squad
-Christian is 3, Manuel 4 and Eduardo & Ana 1 year at SUSE. Björn easily tops this with 10!
-Alex starts his apprenticeship in our team
-Ana, David and Eduardo go to Euruko (pictures!)
-SUSE Studio Express launches
-We collaborated with the SUSE Docu team and refreshed all our OBS books/guides
+## September
+The next month we introduce the concept of a **demolition squad**, 2 people who are responsible for all the repetitive tasks like issue/exception triage, package/gem updates, deployments and so on. We also collaborate with the SUSE documentation team to [refresh all our OBS books/guides](http://openbuildservice.org/2017/09/22/two-new-guides-for-builders/). Björn celebrates a full decade at SUSE and Alex starts his apprenticeship in our team.
 
-Oct
----
-Source to Image Workshop at Open Source Summit Europe (?)
-Ana visits openSUSE.asia
-Christian coach beim Rails Girls Workshop in München.
-Implemented a RabbitMQ message bus
-Changed the hashing of the passwords in our database
-Notifications for projects in your watchlist
+It's also the month we launch SUSE Studio Express workflow to the public that we have worked on so long.
+
+## October
+In October we finish off the implementation of a RabbitMQ based message bus for the OBS, update the hashing algorithm of the passwords in our database and enable notifications for projects in your watchlist. 
+
+Eduardo and Bjrön hold a workshop at the Open Source Summit Europe while Ana visits openSUSE.asia and Christian is coaching at the Rails Girls Workshop in Munich. 
 
 November
 --------
