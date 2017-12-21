@@ -55,7 +55,7 @@ It's also the month we launch SUSE Studio Express workflow to the public that we
 ## October
 In October we finish off the implementation of a RabbitMQ based message bus for the OBS, update the hashing algorithm of the passwords in our database and enable notifications for projects in your watchlist. 
 
-Eduardo and Bjrön hold a workshop at the Open Source Summit Europe while Ana visits openSUSE.asia and Christian is coaching at the Rails Girls Workshop in Munich. 
+Eduardo and Bjrön hold a [workshop at the Open Source Summit Europe](https://osseu17.sched.com/event/ByRq/workshop-continuous-integration-with-the-open-build-service-eduardo-navarro-bjorn-geuken-suse-linux-gmbh), Ana visits openSUSE.asia and Christian is coaching at the Rails Girls Workshop in Munich. 
 
 November
 --------
